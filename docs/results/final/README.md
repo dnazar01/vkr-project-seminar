@@ -8,9 +8,11 @@
 
 | Материал | Файл в репозитории | Google Диск | Объём |
 |---|---|---|---|
-| Итоговый отчёт | [DOCX](final-report.docx) | [Открыть](https://docs.google.com/document/d/13oJWV_ew1gaerFHveQUhfWMOmKZfJJ6M/edit) | 31 страница, около 39% объёма ВКР |
+| Итоговый отчёт | [DOCX](final-report.docx) | [Открыть](https://docs.google.com/document/d/13oJWV_ew1gaerFHveQUhfWMOmKZfJJ6M/edit) | 33 страницы, из них 29 страниц основного текста |
 | Тезисы доклада | [DOCX](abstract.docx) | [Открыть](https://docs.google.com/document/d/1gXxy9jf5_LVdL1yW8OR_hsbibWl1VdmI/edit) | 2 страницы |
-| Презентация | [PPTX](presentation.pptx) | [Открыть](https://docs.google.com/presentation/d/1-ICpc_0Ulbj22824_a-1BO-LNcZuJlgD/edit) | 13 слайдов |
+| Презентация | [PPTX](presentation.pptx) | [Открыть](https://docs.google.com/presentation/d/1-ICpc_0Ulbj22824_a-1BO-LNcZuJlgD/edit) | 13 основных и 6 справочных слайдов |
+
+Полные диаграммы компонентов UML, ER-модель данных, диаграммы последовательности и деятельности, AS-IS и TO-BE перенесены из согласованной ЛР 3 без изменения изображений. В основной части презентации показаны увеличенные фрагменты; полные схемы находятся на слайдах 14–19.
 
 ## Личный вклад и границы результата
 
